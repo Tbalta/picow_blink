@@ -1,0 +1,26 @@
+name = "picow_blink"
+description = ""
+version = "0.1.0-dev"
+
+authors = ["Your Name"]
+maintainers = ["Your Name <example@example.com>"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = ["5"]
+
+executables = ["picow_blink"]
+
+[[depends-on]]
+light_tasking_rp2040 = "^16.1.0"
+
+[[depends-on]]
+rp2040_hal = "^3.0.0-alpha2"
+
+[[pins]]
+rp2040_hal = { url='https://github.com/JeremyGrosser/rp2040_hal', branch='3.x' }
+
+[[depends-on]]
+cyw43 = "~0.1.0-dev"
+
+[[pins]]
+cyw43 = { url='https://github.com/Tbalta/cyw43', branch='dev' }
